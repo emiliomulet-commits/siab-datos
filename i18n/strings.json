@@ -18,8 +18,8 @@
   ]
  },
  {
-  "id": "ef58f95e90",
-  "src": "<a href=\"#que-es\">Qué es</a><a href=\"#tecnologia\">Tecnología</a><a href=\"#experiencia\">Experiencia</a><a href=\"#salud\">Salud dental</a><a href=\"#partners\">Partners</a><a href=\"/recursos\">Artículos y vídeos</a><a class=\"btn btn-teal\" href=\"#contacto\">Hablemos</a>",
+  "id": "74d140a949",
+  "src": "<a href=\"#que-es\">Qué es</a><a href=\"#tecnologia\">Tecnología</a><a href=\"#experiencia\">Experiencia</a><a href=\"#partners\">Partners</a><a href=\"/recursos\">Artículos y vídeos</a><a class=\"btn btn-teal\" href=\"#contacto\">Hablemos</a>",
   "kind": "html",
   "pages": [
    "index.html"
@@ -50,8 +50,8 @@
   ]
  },
  {
-  "id": "c61d1ed467",
-  "src": "<a class=\"btn btn-gold\" href=\"#salud\">Ver el caso de salud dental</a><a class=\"btn btn-line\" href=\"#contacto\">Solicitar una reunión</a>",
+  "id": "4a53dde2ad",
+  "src": "<a class=\"btn btn-gold\" href=\"#contacto\">Solicitar una reunión</a>",
   "kind": "html",
   "pages": [
    "index.html"
@@ -90,8 +90,8 @@
   ]
  },
  {
-  "id": "6bbbad7990",
-  "src": "Clínica dental",
+  "id": "2902b99cf7",
+  "src": "Clínica",
   "kind": "html",
   "pages": [
    "index.html"
@@ -522,142 +522,6 @@
   ]
  },
  {
-  "id": "1c58f86693",
-  "src": "Primer vertical",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "b6270f1dd7",
-  "src": "Espacio de datos para clínicas dentales con IA sobre Microsoft Azure",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "7e4611a319",
-  "src": "Una red de clínicas que entrena y mejora la IA de diagnóstico sin que los datos de los pacientes salgan de cada clínica. Microsoft dentro del nodo; estándares abiertos en la frontera.",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "0a8d738c99",
-  "src": "Qué incluye",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "040d844323",
-  "src": "Nodo de datos por clínica en Azure: historia clínica en FHIR e imagen en DICOM, seudonimizadas en origen.",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "c5647703df",
-  "src": "IA de apoyo al diagnóstico: caries interproximal y pérdida ósea periodontal en radiografía, con validación del dentista.",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "b383694757",
-  "src": "Asistente de expediente: resumen de la historia y borrador de plan de tratamiento revisable.",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "49a849570c",
-  "src": "Conector Eclipse EDC, catálogo HealthDCAT-AP y contratos ODRL entre miembros.",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "0c77b887a6",
-  "src": "Entrenamiento federado entre clínicas con cómputo confidencial.",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "f971750e3f",
-  "src": "<b>3 + 3</b><span>meses de MVP y piloto</span>",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "3f766fd745",
-  "src": "<b>3–5</b><span>clínicas en el piloto</span>",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "3252a29aa6",
-  "src": "<b>0</b><span>datos clínicos fuera de la clínica</span>",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "a80fb1935e",
-  "src": "Por qué ahora",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "bab2b9da9c",
-  "src": "<b>26/03/2027</b><span>Aplicación general del EHDS</span>",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "686dbaf6fb",
-  "src": "<b>02/08/2028</b><span>Reglamento de IA para la IA en productos sanitarios</span>",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "f72d945d0f",
-  "src": "<b>26/03/2029</b><span>Uso secundario de datos de salud con permiso</span>",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
-  "id": "b8f90bbefd",
-  "src": "<b>2031</b><span>Imagen médica en MyHealth@EU</span>",
-  "kind": "html",
-  "pages": [
-   "index.html"
-  ]
- },
- {
   "id": "ca4249a004",
   "src": "Programa de partners · Microsoft Azure",
   "kind": "html",
@@ -1022,8 +886,8 @@
   ]
  },
  {
-  "id": "d6cf3109e5",
-  "src": "Software in a Box diseña y despliega espacios de datos federados conformes a Gaia-X y al EHDS: conectores Eclipse EDC y Pontus-X, contratos ODRL, credenciales verificables y entrenamiento de IA sin mover el dato. Primer vertical: clínicas dentales con IA sobre Microsoft Azure.",
+  "id": "c26504964f",
+  "src": "Software in a Box diseña y despliega espacios de datos federados conformes a Gaia-X y al EHDS: conectores Eclipse EDC y Pontus-X, contratos ODRL, credenciales verificables y entrenamiento de IA sin mover el dato.",
   "kind": "attr",
   "pages": [
    "index.html"
