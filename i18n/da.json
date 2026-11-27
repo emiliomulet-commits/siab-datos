@@ -1,10 +1,8 @@
 {
  "0dc46f8267": "Fødererede datarum · Gaia-X og EHDS | Software in a Box",
  "06847340cc": "<b>Datarum</b><small>fra Software in a Box</small>",
- "ef58f95e90": "<a href=\"#que-es\">Hvad er det</a><a href=\"#tecnologia\">Teknologi</a><a href=\"#experiencia\">Erfaring</a><a href=\"#salud\">Tandsundhed</a><a href=\"#partners\">Partnere</a><a href=\"/recursos\">Artikler og videoer</a><a class=\"btn btn-teal\" href=\"#contacto\">Kontakt os</a>",
  "014208bd7f": "Del data <em>uden at miste kontrollen</em>",
  "4bbe777eee": "Vi designer og implementerer fødererede datarum: hver organisation beholder sine data, bestemmer, hvem der bruger dem og til hvad, og kunstig intelligens lærer af mange uden at noget centraliseres.",
- "c61d1ed467": "<a class=\"btn btn-gold\" href=\"#partners\">Se videoen for partnere</a><a class=\"btn btn-line\" href=\"#contacto\">Book et møde</a>",
  "fa5c86fce8": "Katalog og",
  "3bd29e875e": "fælles regler",
  "9d1ba7ae6a": "node + konnektor",
@@ -62,7 +60,6 @@
  "7e4611a319": "Et netværk af klinikker, der træner og forbedrer diagnostisk AI, uden at patientdata nogensinde forlader den enkelte klinik. Microsoft inde i noden; åbne standarder ved grænsen.",
  "0a8d738c99": "Hvad det omfatter",
  "040d844323": "En datanode pr. klinik eller kæde i Azure Denmark East: journaldata i FHIR og billeder i DICOM, pseudonymiseret ved kilden.",
- "c5647703df": "AI til diagnostisk støtte: approksimal caries og parodontalt knogletab på røntgenbilleder, valideret af tandlægen.",
  "b383694757": "Journalassistent: resumé af historikken og et udkast til behandlingsplan, som kan gennemgås.",
  "49a849570c": "Eclipse EDC-konnektor, HealthDCAT-AP-katalog og ODRL-kontrakter mellem medlemmerne.",
  "0c77b887a6": "Fødereret træning på tværs af klinikker med fortrolig databehandling.",
@@ -117,7 +114,6 @@
  "95198baefc": "Eller skriv til <a href=\"mailto:emilio.mulet@softwareinabox.eu\" style=\"color:#fff;font-weight:600\">emilio.mulet@softwareinabox.eu</a> · <a href=\"tel:+34601398868\" style=\"color:#fff;font-weight:600\">+34 601 398 868</a>",
  "0253235f44": "© 2026 Software in a Box · Fødererede datarum",
  "10c2f10169": "<a href=\"https://www.softwareinabox.eu/aviso-legal.html\">Juridisk meddelelse</a><a href=\"https://www.softwareinabox.eu/privacidad.html\">Privatliv</a><a href=\"https://www.softwareinabox.eu/cookies.html\">Cookies</a>",
- "d6cf3109e5": "Software in a Box designer og implementerer fødererede datarum i overensstemmelse med Gaia-X og EHDS: Eclipse EDC- og Pontus-X-konnektorer, ODRL-kontrakter, verificerbare legitimationsoplysninger og AI-træning uden at flytte data. Første vertikal: tandklinikker med AI på Microsoft Azure – nu med et partnerprogram for Danmark.",
  "b1eda5ad41": "Fødererede datarum · Software in a Box",
  "659c750cc5": "Del data uden at miste kontrollen: konnektorer, ODRL-kontrakter, Gaia-X-legitimation og EHDS.",
  "d2e203e114": "Fødererede datarum",
@@ -333,5 +329,9 @@
  "4b9805826e": "Standardisering af datarum i Den Europæiske Union",
  "3011bbb36a": "StandICT_eu-webinar med talere fra Europa-Kommissionen, CEN/CENELEC JTC 25, ETSI TC DATA, IDSA og DSSC.",
  "7a0eca5865": "Datastandardernes geopolitik",
- "cabb0c9ff4": "<b>Datarum</b><small>datos.softwareinabox.eu</small>"
+ "cabb0c9ff4": "<b>Datarum</b><small>datos.softwareinabox.eu</small>",
+ "74d140a949": "<a href=\"#que-es\">Hvad er det</a><a href=\"#tecnologia\">Teknologi</a><a href=\"#experiencia\">Erfaring</a><a href=\"#partners\">Partnere</a><a href=\"/recursos\">Artikler og videoer</a><a class=\"btn btn-teal\" href=\"#contacto\">Kontakt os</a>",
+ "4a53dde2ad": "<a class=\"btn btn-gold\" href=\"#contacto\">Book et møde</a>",
+ "2902b99cf7": "Klinik",
+ "c26504964f": "Software in a Box designer og implementerer fødererede datarum i overensstemmelse med Gaia-X og EHDS: Eclipse EDC- og Pontus-X-konnektorer, ODRL-kontrakter, verificerbare legitimationsoplysninger og AI-træning uden at flytte data."
 }
